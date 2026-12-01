@@ -17,7 +17,7 @@ extra.set(
 
 plugins {
     kotlin("jvm") version "2.4.21"
-    id("com.palantir.git-version") version "5.1.0"
+    id("com.palantir.git-version") version "5.2.0"
     id("java-gradle-plugin")
     id("com.gradle.plugin-publish") version "2.2.1"
 }
